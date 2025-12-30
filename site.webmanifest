@@ -1,0 +1,33 @@
+{
+  "name": "Dovel Enterprise",
+  "short_name": "Dovel",
+  "description": "Empowering Education, Enabling Success – Professional Training and Coaching",
+  "start_url": "/",
+  "background_color": "#ffffff",
+  "theme_color": "#4CAF50",
+  "orientation": "portrait",
+  "scope": "/",
+  "lang": "en",
+  "pages": [
+    {
+      "path": "/",
+      "title": "Home",
+      "description": "Welcome to Dovel Enterprise, where we specialize in empowering individuals and organizations through personalized learning experiences, technical training, and consulting services."
+    },
+    {
+      "path": "/about",
+      "title": "About Us",
+      "description": "Learn more about Dovel Enterprise, our mission, vision, and the services we offer to help you succeed in the ever-evolving digital landscape."
+    },
+    {
+      "path": "/services",
+      "title": "Our Services",
+      "description": "Explore the range of services Dovel Enterprise offers, including technical training, educational consulting, digital transformation for education, AI, data science, and IT consulting."
+    }
+  ],
+  "icons": [
+    { "src": "/android-chrome-192x192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/android-chrome-512x512.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "display": "standalone"
+}
